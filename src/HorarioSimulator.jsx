@@ -126,7 +126,8 @@ export default function HorarioSimulator() {
   }
 
   return (
-    <div style={{ maxWidth: 1100, margin: "0 auto", padding: 16 }}>
+  <div className="page-center">
+    <div className="page-content">
       <h2 style={{ margin: "0 0 12px 0" }}>Horario Semanal</h2>
 
       {/* PANEL DE CONTROLES */}
@@ -202,7 +203,11 @@ export default function HorarioSimulator() {
           Limpiar
         </button>
 
-        <button onClick={() => window.print()} className="ui-button" title="Imprimir / Guardar como PDF">
+        <button
+          onClick={() => window.print()}
+          className="ui-button"
+          title="Imprimir / Guardar como PDF"
+        >
           Imprimir
         </button>
 
@@ -233,5 +238,6 @@ export default function HorarioSimulator() {
         />
       </div>
     </div>
-  );
-}
+  </div>
+)    
+};
