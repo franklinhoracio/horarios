@@ -1,0 +1,33 @@
+@media print {
+  /* Oculta todo menos el calendario */
+  body {
+    background: white !important;
+  }
+
+  /* Oculta el panel del formulario */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Ajusta el calendario para imprimir */
+  .print-area {
+    border: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* FullCalendar: colores claros para impresión */
+  .fc {
+    --fc-page-bg-color: #ffffff;
+    --fc-neutral-bg-color: #f3f4f6;
+    --fc-border-color: #cbd5e1;
+    --fc-neutral-text-color: #111827;
+    --fc-event-text-color: #ffffff;
+  }
+
+  /* Mejor escala */
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+}

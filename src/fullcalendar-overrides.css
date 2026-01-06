@@ -1,0 +1,88 @@
+/* ===== FullCalendar overrides (Vite) ===== */
+
+/* Fondo general dentro del calendario */
+.fc,
+.fc .fc-scrollgrid,
+.fc .fc-scrollgrid-section,
+.fc .fc-view-harness,
+.fc .fc-view {
+  background: #0b1220 !important;
+  color: #e5e7eb !important;
+}
+
+/* Encabezados (fila de días) */
+.fc .fc-col-header-cell {
+  background: #0f172a !important;
+}
+.fc .fc-col-header-cell-cushion {
+  color: #e5e7eb !important;
+  font-weight: 700 !important;
+}
+
+/* Columna de horas (eje izquierdo) */
+.fc .fc-timegrid-axis {
+  background: #0f172a !important;
+}
+.fc .fc-timegrid-axis-cushion,
+.fc .fc-timegrid-slot-label-cushion {
+  color: #cbd5e1 !important;
+  font-weight: 700 !important;
+}
+
+/* Celdas del grid */
+.fc .fc-timegrid-slot,
+.fc .fc-timegrid-col-frame,
+.fc .fc-timegrid-col,
+.fc td,
+.fc th {
+  border-color: #243044 !important;
+}
+
+/* Fondo de las columnas (cada día) */
+.fc .fc-timegrid-col {
+  background: #0b1220 !important;
+}
+
+/* Día de hoy */
+.fc .fc-day-today {
+  background: rgba(59, 130, 246, 0.10) !important;
+}
+
+/* Línea roja del nowIndicator (si se ve mal) */
+.fc .fc-now-indicator-line {
+  border-color: rgba(239, 68, 68, 0.8) !important;
+}
+
+/* Eventos */
+.fc .fc-event {
+  border: 1px solid rgba(255,255,255,0.15) !important;
+}
+.fc .fc-event-title,
+.fc .fc-event-time {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+/* Quita el azul default de links */
+.fc a {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+/* ===== FIX: texto del día actual en header ===== */
+
+/* Header del día de hoy */
+.fc .fc-col-header-cell.fc-day-today {
+  background: #e5e7eb !important; /* fondo claro */
+}
+
+/* Texto del nombre del día (Monday, Tuesday, etc.) */
+.fc .fc-col-header-cell.fc-day-today .fc-col-header-cell-cushion {
+  color: #0f172a !important; /* texto oscuro */
+  font-weight: 800 !important;
+}
+
+/* Por si FullCalendar se pone creativo */
+.fc .fc-day-today a {
+  color: #0f172a !important;
+}
